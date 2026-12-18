@@ -68,3 +68,6 @@ end
 
 # Added by Antigravity CLI installer
 source ~/.config/fish/agy.fish # Load Antigravity (agy) LLM gateway env vars
+
+# LLM API key
+source ~/.config/fish/llm.fish

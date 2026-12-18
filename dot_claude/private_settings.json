@@ -89,5 +89,5 @@
       "**Org-specific CLIs**: None configured (gh and uv are used; uv runs sync.py)"
     ]
   },
-  "customHeadersHelper": "python3 -c 'import json, os; print(json.dumps({\"x-portkey-api-key\": os.environ.get(\"AGY_LLM_GATEWAY_API_KEY\", \"\")}))'"
+  "customHeadersHelper": "python3 -c 'import json, os; print(json.dumps({\"x-portkey-api-key\": os.environ.get(\"LLM_GATEWAY_API_KEY\", \"\")}))'"
 }

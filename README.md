@@ -17,9 +17,9 @@ Personal dotfiles managed with [`chezmoi`](https://www.chezmoi.io/).
 ## Credentials & Ignored State
 
 - **Secrets**: No API keys or tokens are stored in this repository, and `chezmoi`'s built-in secret scanner is enforced (`[add] secrets = "error"` in `.chezmoi.toml.tmpl`).
-  - Local gateway configuration and `AGY_LLM_GATEWAY_API_KEY` live in `~/.config/fish/agy.fish` (excluded via `.chezmoiignore`).
-  - `opencode`, Claude Code (`customHeadersHelper`), and Codex (`env_http_headers`) all read `AGY_LLM_GATEWAY_API_KEY` dynamically from the environment.
-- **Excluded Paths**: `.chezmoiignore` skips credentials (`gcloud/`, `op/`, `gh/hosts.yml`, `containers/auth.json`, `fish/agy.fish`), caches/receipts (`fish_variables`, `jj/repos/`, `opencode/node_modules/`, `uv/`, `vllm/`, `zed/`), temporary/lock files, and this `README.md`.
+  - Local gateway configuration and `LLM_GATEWAY_API_KEY` / `AGY_LLM_GATEWAY_*` live in `~/.config/fish/llm.fish` and `~/.config/fish/agy.fish` (both excluded via `.chezmoiignore`).
+  - Claude Code (`customHeadersHelper`) and Codex (`env_http_headers`) read `LLM_GATEWAY_API_KEY` dynamically from the environment (and `opencode` reads `AGY_LLM_GATEWAY_API_KEY`).
+- **Excluded Paths**: `.chezmoiignore` skips credentials (`gcloud/`, `op/`, `gh/hosts.yml`, `containers/auth.json`, `fish/agy.fish`, `fish/llm.fish`), caches/receipts (`fish_variables`, `jj/repos/`, `opencode/node_modules/`, `uv/`, `vllm/`, `zed/`), temporary/lock files, and this `README.md`.
 
 ## Setup on a New Machine
 
@@ -28,7 +28,7 @@ Personal dotfiles managed with [`chezmoi`](https://www.chezmoi.io/).
    ```fish
    chezmoi init --apply https://github.com/s-sajid-ali/dotfiles.git
    ```
-3. Create `~/.config/fish/agy.fish` with your local `AGY_LLM_GATEWAY_*` environment variables.
+3. Create `~/.config/fish/llm.fish` (`LLM_GATEWAY_API_KEY`) and `~/.config/fish/agy.fish` (`AGY_LLM_GATEWAY_*`) with your local gateway environment variables.
 
 ## Syncing Updates
 

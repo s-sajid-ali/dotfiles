@@ -1,3 +1,6 @@
+# Repository documentation (not deployed to $HOME)
+README.md
+
 # Chezmoi generates its own config from .chezmoi.toml.tmpl
 .config/chezmoi
 .config/chezmoi/**

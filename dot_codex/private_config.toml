@@ -1,0 +1,167 @@
+model = "gpt-6.1-sol"
+model_provider = "portkey"
+
+[model_providers.portkey]
+name = "Portkey"
+base_url = "https://ai-gateway.apps.cloud.rt.nyu.edu/v1"
+http_headers = { "x-portkey-provider" = "@gpt61sol" }
+env_http_headers = { "x-portkey-api-key" = "AGY_LLM_GATEWAY_API_KEY" }
+
+[projects."/Users/ss19980/Documents/packages/hello-django"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-docs"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-portkey-deployment"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/temp/temp"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-coldfront"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rtc-helm-charts"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/coldfront-slurm-plugin"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-coldfront-slurm-plugin"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-schemas"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rtc-argocd"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-portkey-terraform-config"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/openapi-python-client"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-coldfront-deployment"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/schema-catalog"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rtc-k8s-lint"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/local-llm"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rtc-gateway-resources"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/dirge-sandbox-microvm-images"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/test"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/llm-forc"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/projects_coldfront"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/portkey_test"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/hpc-ood-config"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/knative-tests"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rtc-knative"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-github-actions-policy"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-fastapi-grouper"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/terraform-rts-jupyterhub"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-fastapi-quota-metrics"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/coldfront"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/gitops-operator"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-fastapi-ood"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rtc-cert-manager"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rtc-tekton-resources"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rtc-atlantis-deployment"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-fastapi-accounts"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-vault"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/cadence-ai-samples"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rtc-fastapi-slurm"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/hpc-fastapi-filesystem"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-fastapi-coldfront"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/nyuit-fastapi-identity"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/demo-atlantis-to-manage-gcp"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-fastapi-freeipa"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rtc-ansible-vault"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/rts-fastapi-apps"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/tf-gcp-admin"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/opentelemetry.io"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/opentelemetry-python-contrib"]
+trust_level = "trusted"
+
+[projects."/Users/ss19980/Documents/packages/misc"]
+trust_level = "trusted"
+
+[tui]
+screen_reader_detection_done = true
+
+[tui.model_availability_nux]
+"gpt-6.1-sol" = 4
+
+[mcp_servers.flux-schema-catalog]
+url = "https://schemas.fluxoperator.dev/mcp"

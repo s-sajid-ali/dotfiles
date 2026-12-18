@@ -1,0 +1,16 @@
+{
+  "provider": "local-vllm",
+  "sandbox": {
+    "mode": "microvm",
+    "image": "ghcr.io/s-sajid-ali/dirge-sandbox-microvm-images/python-dev-arm64"
+  },
+  "providers": {
+    "local-vllm": {
+      "provider_type": "custom",
+      "allow_insecure": true,
+      "model": "LiquidAI/LFM2.5-2.6B-MLX-nvfp4",
+      "base_url": "http://localhost:8080/v1",
+      "api_key_env": ""
+    }
+  }
+}

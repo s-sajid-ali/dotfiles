@@ -1,0 +1,45 @@
+# Chezmoi generates its own config from .chezmoi.toml.tmpl
+.config/chezmoi
+.config/chezmoi/**
+
+# Credentials and local account state
+.config/gcloud
+.config/gcloud/**
+.config/op
+.config/op/**
+.config/gh/hosts.yml
+.config/containers/auth.json
+.config/fish/agy.fish
+
+# Generated caches, installation receipts, and machine state
+.config/configstore
+.config/configstore/**
+.config/jj/repos
+.config/jj/repos/**
+.config/vllm
+.config/vllm/**
+.config/zed
+.config/zed/**
+.config/containers/podman
+.config/containers/podman/**
+.config/containers/podman-connections.json*
+.config/fish/fish_variables
+.config/fish/conf.d/fish_frozen_key_bindings.fish
+.config/atuin/atuin-receipt.json
+.config/uv
+.config/uv/**
+.config/opencode/node_modules
+.config/opencode/node_modules/**
+.config/opencode/package.json
+.config/opencode/bun.lock
+.config/opencode/.gitignore
+
+# Backups, sockets, and temporary files
+**/.DS_Store
+**/*.bak
+**/*.log
+**/*.lock
+**/*.swp
+**/*.swo
+**/*.sock
+**/*~

@@ -1,0 +1,10 @@
+[tools]
+chezmoi = "latest"
+flux2 = "latest"
+fzf = "latest"
+"github:BurntSushi/ripgrep" = "latest"
+kubecolor = "latest"
+node = "26"
+pnpm = "latest"
+tfenv = "latest"
+yq = "latest"

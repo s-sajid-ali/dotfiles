@@ -1,0 +1,9 @@
+[diff]
+    external = difft
+[push]
+	autoSetupRemote = true
+[user]
+	email = sajidsyed2021@u.northwestern.edu
+	name = Sajid Ali
+[fetch]
+	prune = true

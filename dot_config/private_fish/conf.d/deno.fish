@@ -1,0 +1,1 @@
+source "/Users/ss19980/.deno/env.fish"
